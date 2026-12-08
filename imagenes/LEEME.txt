@@ -1,0 +1,19 @@
+CARPETA DE IMÁGENES — GALERÍA
+
+Coloca tus fotografías dentro de esta carpeta y usa estos nombres exactos:
+
+imagen1.jpg — Obra principal para la portada.
+imagen2.jpg — Pintura de estilo impresionista.
+imagen3.jpg — Retrato artístico.
+imagen4.jpg — Obra destacada de la colección.
+imagen5.jpg — Pintura contemporánea.
+imagen6.jpg — Detalle de una obra o escultura.
+imagen7.jpg — Obra con colores llamativos.
+imagen8.jpg — Otra pieza de la colección.
+imagen9.jpg — Fotografía de una exposición o galería.
+
+Recomendaciones:
+- Usa formato JPG o JPEG.
+- Conserva los nombres exactos.
+- No elimines esta carpeta; el HTML busca las imágenes aquí.
+- Puedes reemplazar las fotografías cuando quieras sin modificar el código.

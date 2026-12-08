@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GALERÍA: descubre, explora y adquiere obras de arte. Una colección para amantes del arte y la creatividad.">
+  <meta name="theme-color" content="#dcecff">
+  <title>GALERÍA | Arte que inspira</title>
+      <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="logo" href="#inicio" aria-label="GALERÍA, inicio">GALE<span>RÍA.</span></a>
+      <nav class="nav-links" id="navLinks" aria-label="Menú principal">
+        <a href="#inicio">Inicio</a><a href="#coleccion">Colección</a><a href="#servicios">Servicios</a>
+        <a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a>
+      </nav>
+      <a class="nav-cta" href="https://wa.me/525530500120?text=Hola%2C%20me%20gustar%C3%ADa%20conocer%20la%20galer%C3%ADa." target="_blank" rel="noopener">Hablemos ↗</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <span class="eyebrow">Un espacio para el arte</span>
+          <h1>El arte hace<br><em>más bella</em> la vida.</h1>
+          <p class="hero-copy">Descubre obras que cuentan historias, despiertan emociones y transforman espacios. Explora nuestra selección y encuentra esa pieza que conecta contigo.</p>
+          <div class="hero-actions">
+            <a class="btn btn-blue" href="#coleccion">Explorar colección <span>↗</span></a>
+            <a class="btn btn-light" href="https://wa.me/525530500120?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20las%20obras." target="_blank" rel="noopener">Contactar por WhatsApp</a>
+          </div>
+          <div class="hero-note"><div class="avatars"><span>✦</span><span>◒</span><span>✿</span></div><span>Arte para mirar, sentir y compartir.</span></div>
+        </div>
+        <div class="art-collage reveal" aria-label="Composición de obras de arte">
+          <div class="art-main"><img src="imagenes/imagen1.jpg" alt="Obra artística principal de la colección" onerror="this.style.display='none';this.parentElement.classList.add('placeholder');this.parentElement.innerHTML='<div><span>✦</span><strong>Tu obra destacada</strong><br><small>Agrega aquí imagen1.jpg</small></div>'"></div>
+          <img class="art-float one" src="imagenes/imagen2.jpg" alt="Detalle de una obra de arte" onerror="this.style.display='none'">
+          <img class="art-float two" src="imagenes/imagen3.jpg" alt="Otra obra de la colección" onerror="this.style.display='none'">
+          <div class="art-sticker">Arte que inspira ✧</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="servicios">
+      <div class="container">
+        <div class="section-head reveal"><div><span class="eyebrow">Qué encontrarás</span><h2>Un mundo de posibilidades</h2></div><p>Un lugar para descubrir nuevas miradas, conectar con artistas y llevar el arte a tu vida cotidiana.</p></div>
+        <div class="cards">
+          <article class="service-card reveal"><div class="icon">▧</div><h3>Exhibiciones</h3><p>Conoce propuestas artísticas, estilos y obras seleccionadas para inspirarte en cada visita.</p></article>
+          <article class="service-card reveal"><div class="icon">✧</div><h3>Obras en venta</h3><p>Encuentra piezas especiales para tu colección o para darle personalidad a tus espacios.</p></article>
+          <article class="service-card reveal"><div class="icon">♡</div><h3>Asesoría artística</h3><p>Te ayudamos a elegir una obra que conecte con tus gustos, tu espacio y tu presupuesto.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="coleccion">
+      <div class="container">
+        <div class="section-head reveal"><div><span class="eyebrow">Selección especial</span><h2>Obras que cuentan historias</h2></div><p>Una muestra de nuestro universo visual. Escríbenos para conocer disponibilidad, detalles y precios.</p></div>
+        <div class="gallery-grid">
+          <article class="gallery-item reveal"><img src="imagenes/imagen4.jpg" alt="Pintura destacada de la galería" onerror="this.remove();this.parentElement.innerHTML='<div class=placeholder><div><span>✿</span><strong>Obra destacada</strong><br><small>imagen4.jpg</small></div></div>'"><div class="gallery-caption"><strong>Obra destacada</strong><small>Una pieza para contemplar</small></div></article>
+          <article class="gallery-item reveal"><img src="imagenes/imagen5.jpg" alt="Obra de arte de la colección" onerror="this.remove();this.parentElement.innerHTML='<div class=placeholder><div><span>◌</span><strong>Arte contemporáneo</strong><br><small>imagen5.jpg</small></div></div>'"><div class="gallery-caption"><strong>Arte contemporáneo</strong><small>Color y expresión</small></div></article>
+          <article class="gallery-item reveal"><img src="imagenes/imagen6.jpg" alt="Detalle de una obra artística" onerror="this.remove();this.parentElement.innerHTML='<div class=placeholder><div><span>✧</span><strong>Detalle artístico</strong><br><small>imagen6.jpg</small></div></div>'"><div class="gallery-caption"><strong>Detalle artístico</strong><small>Texturas y formas</small></div></article>
+          <article class="gallery-item reveal"><img src="imagenes/imagen7.jpg" alt="Pieza de arte disponible" onerror="this.remove();this.parentElement.innerHTML='<div class=placeholder><div><span>❋</span><strong>Pieza especial</strong><br><small>imagen7.jpg</small></div></div>'"><div class="gallery-caption"><strong>Pieza especial</strong><small>Descubre su historia</small></div></article>
+          <article class="gallery-item reveal"><img src="imagenes/imagen8.jpg" alt="Obra de la galería" onerror="this.remove();this.parentElement.innerHTML='<div class=placeholder><div><span>◈</span><strong>Nueva mirada</strong><br><small>imagen8.jpg</small></div></div>'"><div class="gallery-caption"><strong>Nueva mirada</strong><small>Arte para tus espacios</small></div></article>
+        </div>
+        <div style="text-align:center;margin-top:30px" class="reveal"><a class="btn btn-light" href="https://wa.me/525530500120?text=Hola%2C%20quiero%20ver%20el%20cat%C3%A1logo%20completo%20de%20obras." target="_blank" rel="noopener">Solicitar catálogo completo ↗</a></div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="nosotros">
+      <div class="container benefits">
+        <div class="benefit-art reveal"><img src="imagenes/imagen9.jpg" alt="Ambiente de una exposición de arte" onerror="this.style.display='none';this.parentElement.innerHTML='<div class=placeholder style=min-height:310px><div><span>▧</span><strong>Un espacio para crear conexiones</strong><br><small>Agrega imagen9.jpg</small></div></div>'"></div>
+        <div class="reveal"><span class="eyebrow">Nuestra esencia</span><h2 style="font-size:clamp(2.2rem,4vw,3.2rem);margin-top:14px">El arte merece un lugar especial.</h2><p style="color:var(--muted)">Creemos que cada obra tiene algo que decir y que el arte puede convertir cualquier espacio en algo único. Queremos acercarte a propuestas creativas y ayudarte a encontrar piezas que tengan significado para ti.</p>
+          <div class="benefit-list">
+            <div class="benefit"><span class="check">✓</span><div><h3>Selección con intención</h3><p>Obras elegidas por su fuerza visual, personalidad y capacidad de inspirar.</p></div></div>
+            <div class="benefit"><span class="check">✓</span><div><h3>Atención cercana</h3><p>Te acompañamos para resolver tus dudas y encontrar la pieza ideal.</p></div></div>
+            <div class="benefit"><span class="check">✓</span><div><h3>Arte para todos los espacios</h3><p>Ideas para coleccionar, regalar o darle un nuevo carácter a tu entorno.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="opiniones">
+      <div class="container">
+        <div class="section-head reveal"><div><span class="eyebrow">Experiencias</span><h2>Lo que queremos inspirar</h2></div><p>Un buen encuentro con el arte se recuerda. Aquí puedes compartir las experiencias reales de quienes visitan tu galería.</p></div>
+        <div class="quote-grid">
+          <article class="quote reveal"><div class="stars">★★★★★</div><p>“Encontré una obra que hizo que mi espacio se sintiera completamente diferente. La atención fue muy amable.”</p><div class="person"><span class="person-mark">M</span>Mariana G.</div></article>
+          <article class="quote reveal"><div class="stars">★★★★★</div><p>“Me encantó descubrir artistas y estilos nuevos. Es un lugar que te invita a detenerte y observar.”</p><div class="person"><span class="person-mark">A</span>Andrea R.</div></article>
+          <article class="quote reveal"><div class="stars">★★★★★</div><p>“Me orientaron para elegir una pieza especial. Fue una experiencia cercana y muy inspiradora.”</p><div class="person"><span class="person-mark">D</span>Daniel C.</div></article>
+        </div>
+        <p class="form-note" style="text-align:center;margin-top:14px">Nota: reemplaza estos textos de ejemplo por testimonios auténticos de tus clientes antes de publicar.</p>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="preguntas">
+      <div class="container">
+        <div class="section-head reveal" style="justify-content:center;text-align:center"><div><span class="eyebrow">Resolvemos tus dudas</span><h2>Preguntas frecuentes</h2></div></div>
+        <div class="faq-wrap reveal">
+          <details><summary>¿Puedo comprar las obras que aparecen en la galería?</summary><p>Sí, puedes consultarnos por WhatsApp para confirmar disponibilidad, precio y detalles de la obra que te interesa.</p></details>
+          <details><summary>¿Cómo puedo conocer más sobre una pieza?</summary><p>Envíanos el nombre o una captura de la obra y con gusto te compartiremos la información disponible.</p></details>
+          <details><summary>¿Me pueden ayudar a elegir una obra para mi espacio?</summary><p>¡Claro! Cuéntanos qué espacio quieres decorar, qué estilo te gusta y te orientaremos para encontrar una pieza adecuada.</p></details>
+          <details><summary>¿Cómo puedo visitar la galería?</summary><p>Escríbenos para recibir información sobre horarios, ubicación y próximas exhibiciones.</p></details>
+          <details><summary>¿Realizan envíos?</summary><p>Consulta con nuestro equipo las opciones de entrega disponibles para la obra que te interesa.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contacto">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <div><span class="eyebrow">Conectemos</span><h2>Encuentra tu próxima obra favorita.</h2><p>¿Te interesa una pieza, quieres conocer la colección o tienes alguna pregunta? Escríbenos. Nos encantará ayudarte.</p>
+            <div class="contact-info"><span>✉ Atención personalizada</span><span>◉ Respuesta directa por WhatsApp</span><span>✧ Arte, ideas y nuevas experiencias</span></div>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <div class="field"><label for="nombre">Tu nombre</label><input id="nombre" name="nombre" type="text" placeholder="¿Cómo te llamas?" required></div>
+            <div class="field"><label for="email">Correo electrónico (opcional)</label><input id="email" name="email" type="email" placeholder="tucorreo@ejemplo.com"></div>
+            <div class="field"><label for="interes">¿Qué te interesa?</label><select id="interes" name="interes"><option>Comprar una obra</option><option>Conocer la colección</option><option>Visitar una exhibición</option><option>Asesoría para elegir una obra</option><option>Otra consulta</option></select></div>
+            <div class="field"><label for="mensaje">Tu mensaje</label><textarea id="mensaje" name="mensaje" placeholder="Cuéntanos qué obra o información buscas..."></textarea></div>
+            <button class="btn btn-blue" type="submit">Enviar por WhatsApp ↗</button>
+            <p class="form-note">Al enviar, se abrirá WhatsApp con tu mensaje listo para enviar.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div><a class="logo" href="#inicio">GALE<span>RÍA.</span></a><p>Arte que inspira, conecta y transforma.</p></div>
+        <div><strong>Explora</strong><p><a href="#coleccion">Colección</a> · <a href="#servicios">Servicios</a> · <a href="#nosotros">Nosotros</a></p></div>
+        <div><strong>Contacto y redes</strong><p><a href="https://wa.me/525530500120" target="_blank" rel="noopener">WhatsApp: 55 3050 0120</a></p><div class="socials"><a href="#" aria-label="Instagram (agrega tu enlace)">Instagram</a><a href="#" aria-label="Facebook (agrega tu enlace)">Facebook</a><a href="mailto:contacto@tugaleria.com">Correo</a></div></div>
+      </div>
+      <div class="copyright">© <span id="year"></span> GALERÍA. Todos los derechos reservados.</div>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/525530500120?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20de%20GALER%C3%8DA." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">✆</a>
+
+    <script src="script.js"></script>
+</body>
+</html>
